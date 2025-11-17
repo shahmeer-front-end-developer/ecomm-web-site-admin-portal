@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin - Add Product</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; padding:24px; background:#fafafa; }
+    .wrap { max-width:640px; margin:40px auto; background:#fff; padding:20px; border-radius:10px; box-shadow:0 8px 24px rgba(0,0,0,0.06); }
+    input, select { width:100%; padding:10px; margin:8px 0; border-radius:6px; border:1px solid #ddd; }
+    button { padding:10px 16px; background:#2c7dfa; color:#fff; border:none; border-radius:8px; cursor:pointer; }
+    .back { display:inline-block; margin-bottom:12px; color:#2c7dfa; text-decoration:none;}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a href="index.html" class="back">← Back to Store</a>
+    <h2>Add New Product</h2>
+    <form id="addForm">
+      <input id="name" placeholder="Product name" required />
+      <input id="price" type="number" placeholder="Price (number)" required />
+      <input id="reviews" type="number" placeholder="Reviews (number)" required />
+      <input id="image" placeholder="Image URL (optional)" />
+      <select id="category" required>
+        <option value="">Select category</option>
+        <option>Phones</option>
+        <option>Computers</option>
+        <option>Accessories</option>
+        <option>Laptops</option>
+        <option>Monitors</option>
+        <option>Networking</option>
+        <option>PC Gaming</option>
+      </select>
+      <div style="margin-top:12px;">
+        <button type="submit">Add Product</button>
+      </div>
+    </form>
+    <hr style="margin:20px 0;" />
+    <h3>Existing products in localStorage</h3>
+    <div id="currentList"></div>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

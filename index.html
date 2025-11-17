@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>eTrade Store</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="navbar">
+    <div class="left">
+      <div class="logo">eTrade</div>
+      <nav class="main-nav">
+        <a href="#">Home</a>
+        <a href="#">Shop</a>
+        <a href="#">Pages</a>
+        <a href="#">Blog</a>
+        <a href="#">Contact</a>
+      </nav>
+    </div>
+    <div class="right">
+      <a href="admin.html" class="admin-link">Admin</a>
+      <span class="icon">🔍</span>
+      <span class="icon">🛒</span>
+      <span class="icon">👤</span>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-left">
+      <p class="tag">Hot Deal This Week</p>
+      <h1>Roco Wireless<br/> Headphone</h1>
+      <p class="small">Enhance your listening experience with high-fidelity sound and comfort.</p>
+      <div class="hero-actions">
+        <button class="shop-btn">Shop Now</button>
+        <div class="price-badge">From <strong>$49.00</strong></div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <img class="hero-img" src="https://i.imgur.com/rC5cJvX.png" alt="headphone" />
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="categories-section">
+    <h2 class="section-title">Browse by Category</h2>
+    <div id="category-list" class="category-list">
+      <!-- buttons injected or static -->
+      <button class="cat-btn active" data-cat="All">All</button>
+      <button class="cat-btn" data-cat="Phones">Phones</button>
+      <button class="cat-btn" data-cat="Computers">Computers</button>
+      <button class="cat-btn" data-cat="Accessories">Accessories</button>
+      <button class="cat-btn" data-cat="Laptops">Laptops</button>
+      <button class="cat-btn" data-cat="Monitors">Monitors</button>
+      <button class="cat-btn" data-cat="Networking">Networking</button>
+      <button class="cat-btn" data-cat="PC Gaming">PC Gaming</button>
+    </div>
+  </section>
+
+  <!-- BANNER -->
+  <section class="banner">
+    <div class="banner-left">
+      <p class="tag">Don't Miss</p>
+      <h2>Enhance Your Music Experience</h2>
+      <p>Top quality sound, long battery life and premium comfort — grab the deal now.</p>
+      <button class="shop-btn small">Check It Out</button>
+    </div>
+    <div class="banner-right">
+      <img src="https://i.imgur.com/XIhFzTv.png" alt="banner headphone" />
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products-section">
+    <h2 class="section-title">Explore our Products</h2>
+    <div id="product-grid" class="product-grid"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
